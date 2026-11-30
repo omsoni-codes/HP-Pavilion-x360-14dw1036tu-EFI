@@ -1,7 +1,7 @@
 # 🔍 Component Health Card: VirtualSMC & Battery Monitor
 ### HP Pavilion x360 Convertible 14-dw1036tu OpenCore EFI
 **Maintained by:** [Om Soni (omsoni-codes)](https://github.com/omsoni-codes)  
-**Last Verified:** `2026-11-29 20:05 IST` (`2026-11-29 14:35:11 UTC`)
+**Last Verified:** `2026-11-30 20:05 IST` (`2026-11-30 14:35:34 UTC`)
 
 ---
 
