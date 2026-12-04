@@ -2,7 +2,7 @@
 ### HP Pavilion x360 Convertible 14-dw1036tu macOS Tahoe & Sequoia OpenCore EFI
 **Maintained by:** [Om Soni (omsoni-codes)](https://github.com/omsoni-codes)  
 **Verification Schedule:** Daily at 8:00 PM IST (14:30 UTC)  
-**Last Verified:** `2026-12-03 20:00 IST` (`2026-12-03 14:30:04 UTC`)
+**Last Verified:** `2026-12-04 20:01 IST` (`2026-12-04 14:31:03 UTC`)
 
 ---
 
