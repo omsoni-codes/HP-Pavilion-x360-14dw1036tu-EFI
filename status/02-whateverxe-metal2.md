@@ -1,7 +1,7 @@
 # 🔍 Component Health Card: WhateverXe Intel Xe-LP GPU
 ### HP Pavilion x360 Convertible 14-dw1036tu OpenCore EFI
 **Maintained by:** [Om Soni (omsoni-codes)](https://github.com/omsoni-codes)  
-**Last Verified:** `2026-12-04 20:01 IST` (`2026-12-04 14:31:03 UTC`)
+**Last Verified:** `2026-12-05 20:00 IST` (`2026-12-05 14:30:04 UTC`)
 
 ---
 
