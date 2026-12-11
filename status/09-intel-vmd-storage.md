@@ -1,7 +1,7 @@
 # 🔍 Component Health Card: Intel Tiger Lake VMD NVMe
 ### HP Pavilion x360 Convertible 14-dw1036tu OpenCore EFI
 **Maintained by:** [Om Soni (omsoni-codes)](https://github.com/omsoni-codes)  
-**Last Verified:** `2026-12-09 20:13 IST` (`2026-12-09 14:43:42 UTC`)
+**Last Verified:** `2026-12-11 20:14 IST` (`2026-12-11 14:44:50 UTC`)
 
 ---
 
