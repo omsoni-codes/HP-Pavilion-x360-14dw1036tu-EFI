@@ -1,7 +1,7 @@
 # 🔍 Component Health Card: Intel AX201 Bluetooth 5.0
 ### HP Pavilion x360 Convertible 14-dw1036tu OpenCore EFI
 **Maintained by:** [Om Soni (omsoni-codes)](https://github.com/omsoni-codes)  
-**Last Verified:** `2026-12-18 20:13 IST` (`2026-12-18 14:43:36 UTC`)
+**Last Verified:** `2026-12-19 20:01 IST` (`2026-12-19 14:31:53 UTC`)
 
 ---
 
