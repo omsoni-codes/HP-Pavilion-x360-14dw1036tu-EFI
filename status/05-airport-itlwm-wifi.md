@@ -1,7 +1,7 @@
 # 🔍 Component Health Card: Intel Wi-Fi 6 AX201 Native
 ### HP Pavilion x360 Convertible 14-dw1036tu OpenCore EFI
 **Maintained by:** [Om Soni (omsoni-codes)](https://github.com/omsoni-codes)  
-**Last Verified:** `2026-12-21 20:00 IST` (`2026-12-21 14:30:01 UTC`)
+**Last Verified:** `2026-12-22 20:00 IST` (`2026-12-22 14:30:02 UTC`)
 
 ---
 
