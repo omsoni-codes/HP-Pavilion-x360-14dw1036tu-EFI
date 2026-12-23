@@ -1,7 +1,7 @@
 # 🔍 Component Health Card: Realtek ALC287 Audio Codec
 ### HP Pavilion x360 Convertible 14-dw1036tu OpenCore EFI
 **Maintained by:** [Om Soni (omsoni-codes)](https://github.com/omsoni-codes)  
-**Last Verified:** `2026-12-22 20:00 IST` (`2026-12-22 14:30:02 UTC`)
+**Last Verified:** `2026-12-23 20:14 IST` (`2026-12-23 14:44:44 UTC`)
 
 ---
 
